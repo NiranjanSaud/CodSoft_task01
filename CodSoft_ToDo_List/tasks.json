@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "title": "Complete CodSoft Python Internship Task 1",
+        "completed": true
+    },
+    {
+        "id": 2,
+        "title": "Learn Python",
+        "completed": false
+    }
+]
